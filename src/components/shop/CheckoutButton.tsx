@@ -12,7 +12,7 @@ interface CheckoutButtonProps {
 
 export function CheckoutButton({
   productId,
-  productSlug,
+  productSlug: _productSlug,
   quantity = 1,
 }: CheckoutButtonProps) {
   const tShop = useTranslations('shop')

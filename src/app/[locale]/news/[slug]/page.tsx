@@ -9,16 +9,6 @@ interface Props {
   params: Promise<{ locale: string; slug: string }>
 }
 
-interface NewsArticle {
-  id: string
-  slug: string
-  title: string
-  excerpt: string
-  content: string
-  published_at: string | null
-  cover_image_url: string | null
-}
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params
   const article = getArticleBySlug(slug)

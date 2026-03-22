@@ -4,7 +4,6 @@ import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
 import { PLACEHOLDER_ALBUMS } from '@/lib/placeholder-data'
 import { Badge } from '@/components/ui/Badge'
-import type { Product } from '@/types/product'
 
 interface Props {
   params: Promise<{ locale: string }>

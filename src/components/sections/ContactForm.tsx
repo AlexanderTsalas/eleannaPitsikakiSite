@@ -19,7 +19,6 @@ type ContactFormData = z.infer<typeof contactSchema>
 
 export function ContactForm() {
   const t = useTranslations('contact')
-  const tErrors = useTranslations('errors')
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
 
   const {

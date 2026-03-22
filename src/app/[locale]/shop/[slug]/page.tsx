@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { getTranslations } from 'next-intl/server'
 import { ProductDetail } from '@/components/shop/ProductDetail'
 import { RatingForm } from '@/components/ratings/RatingForm'
 import { RatingDisplay } from '@/components/ratings/RatingDisplay'
@@ -47,8 +46,7 @@ export function generateStaticParams() {
 }
 
 export default async function ProductPage({ params }: Props) {
-  const { locale, slug } = await params
-  const t = await getTranslations({ locale, namespace: 'shop' })
+  const { slug } = await params
   const product = getProductBySlug(slug)
   if (!product) notFound()
 

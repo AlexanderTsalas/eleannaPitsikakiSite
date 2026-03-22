@@ -7,16 +7,6 @@ interface Props {
   params: Promise<{ locale: string }>
 }
 
-interface PressItem {
-  id: string
-  publication: string
-  quote: string
-  author: string | null
-  url: string | null
-  is_featured: boolean
-  sort_order: number
-}
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
   const base = 'https://eleannapitsikaki.de'
