@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "biography": "Biography",
+    "discography": "Discography",
+    "tours": "Tours",
+    "projects": "Projects",
+    "teaching": "Teaching",
+    "press": "Press",
+    "shop": "Shop",
+    "contact": "Contact",
+    "news": "News",
+    "home": "Home"
+  },
+  "hero": {
+    "subtitle": "Qanun Artist",
+    "scrollCue": "Scroll to explore"
+  },
+  "biography": {
+    "title": "Biography",
+    "pageTitle": "Biography | Eleanna Pitsikaki",
+    "metaDescription": "Eleanna Pitsikaki is one of the most distinctive voices of the qanun on the global music scene. Born in Crete and based in Germany.",
+    "shortBio": "Eleanna Pitsikaki is one of the most distinctive voices of the qanun on the global music scene. Born in Crete and based in Germany, she weaves together makam, jazz, and ancestral sound into a contemporary transcultural language.",
+    "fullBio": "TODO: replace with full biography text",
+    "facts": {
+      "instrument": "Qanun",
+      "origin": "Crete, Greece",
+      "based": "Frankfurt, Germany",
+      "genres": "World Music · Jazz · Transcultural Music · Ottoman Classical Music"
+    }
+  },
+  "discography": {
+    "title": "Discography",
+    "pageTitle": "Discography | Eleanna Pitsikaki",
+    "metaDescription": "Explore the discography of Eleanna Pitsikaki, including the debut album Àroma.",
+    "buyOn": "Buy on Bandcamp",
+    "listenOn": "Listen",
+    "reviews": "Reviews",
+    "writeReview": "Write a Review",
+    "noAlbums": "No albums found."
+  },
+  "tours": {
+    "title": "Tours & Concerts",
+    "pageTitle": "Tours | Eleanna Pitsikaki",
+    "metaDescription": "Upcoming concerts and tours by Eleanna Pitsikaki.",
+    "tickets": "Get Tickets",
+    "noEvents": "No upcoming events at this time. Check back soon.",
+    "upcoming": "Upcoming Concerts",
+    "past": "Past Concerts"
+  },
+  "projects": {
+    "title": "Projects",
+    "pageTitle": "Projects | Eleanna Pitsikaki",
+    "metaDescription": "Musical projects by Eleanna Pitsikaki including Trickster Orchestra and OMOPO Orchestra.",
+    "tricksterOrchestra": {
+      "name": "Trickster Orchestra",
+      "description": "A unique ensemble on ECM Records, blending transcultural improvisation with orchestral composition. Eleanna is a core member and qanun voice of this internationally acclaimed project."
+    },
+    "omopo": {
+      "name": "OMOPO Orchestra",
+      "description": "As Artistic Director, Eleanna leads OMOPO — an intercultural orchestra exploring the sonic bridges between the Middle East, Mediterranean, and Europe."
+    }
+  },
+  "teaching": {
+    "title": "Teaching",
+    "pageTitle": "Teaching | Eleanna Pitsikaki",
+    "metaDescription": "Eleanna Pitsikaki teaches qanun and transcultural music at leading German music universities.",
+    "intro": "Eleanna is committed to transmitting the art of qanun and the richness of transcultural music to the next generation of musicians.",
+    "institutions": "Teaching Institutions",
+    "workshops": "Workshops",
+    "workshopsDescription": "Eleanna offers master classes and workshops in qanun technique, maqam theory, and transcultural improvisation. For inquiries, please use the contact form."
+  },
+  "press": {
+    "title": "Press & Awards",
+    "pageTitle": "Press | Eleanna Pitsikaki",
+    "metaDescription": "Press coverage and awards for Eleanna Pitsikaki and her album Àroma.",
+    "awards": "Awards & Recognition",
+    "quotes": "Press Quotes",
+    "pressKit": "Download Press Kit",
+    "silverAward": "Silver Award",
+    "globalMusicAwards": "Global Music Awards",
+    "preis": "Nominated: Preis der deutschen Schallplattenkritik"
+  },
+  "shop": {
+    "title": "Shop",
+    "pageTitle": "Shop | Eleanna Pitsikaki",
+    "metaDescription": "Buy music and merchandise from Eleanna Pitsikaki.",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "checkout": "Checkout",
+    "cart": "Cart",
+    "emptyCart": "Your cart is empty.",
+    "continueShopping": "Continue Shopping",
+    "orderTotal": "Order Total",
+    "quantity": "Quantity",
+    "remove": "Remove",
+    "digital": "Digital Download",
+    "merch": "Merchandise",
+    "free": "Free",
+    "successTitle": "Thank You!",
+    "successMessage": "Your order has been confirmed. Check your email for details.",
+    "backToShop": "Back to Shop"
+  },
+  "contact": {
+    "title": "Contact",
+    "pageTitle": "Contact | Eleanna Pitsikaki",
+    "metaDescription": "Get in touch with Eleanna Pitsikaki for bookings, press, and teaching inquiries.",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "subjects": {
+        "booking": "Concert Booking",
+        "press": "Press Inquiry",
+        "teaching": "Teaching / Workshop",
+        "general": "General Inquiry"
+      }
+    },
+    "success": "Thank you! Your message has been received. I'll be in touch soon.",
+    "error": "Something went wrong. Please try again or email directly.",
+    "socialLinks": "Social & Links",
+    "bookingAgent": "For bookings, please use the form above or contact directly."
+  },
+  "news": {
+    "title": "News",
+    "pageTitle": "News | Eleanna Pitsikaki",
+    "metaDescription": "Latest news from Eleanna Pitsikaki.",
+    "readMore": "Read More",
+    "backToNews": "Back to News",
+    "noNews": "No news articles yet."
+  },
+  "ratings": {
+    "writeReview": "Write a Review",
+    "yourName": "Your Name",
+    "yourEmail": "Email (optional)",
+    "yourRating": "Your Rating",
+    "yourReview": "Your Review (optional)",
+    "reviewPlaceholder": "Share your thoughts about this album...",
+    "submit": "Submit Review",
+    "submitting": "Submitting...",
+    "success": "Thank you! Your review is awaiting approval.",
+    "error": "Could not submit your review. Please try again.",
+    "noReviews": "No reviews yet. Be the first!",
+    "aggregate": "{count} reviews · Average {average}/5",
+    "reviewedBy": "Reviewed by {name}",
+    "stars": "{count} stars"
+  },
+  "footer": {
+    "tagline": "Qanun Artist · Award-Winner · Transcultural Sound Explorer",
+    "copyright": "© {year} Eleanna Pitsikaki. All rights reserved.",
+    "newsletter": "Stay Updated",
+    "newsletterDescription": "News about concerts, releases, and workshops.",
+    "newsletterPlaceholder": "Your email address",
+    "newsletterSubmit": "Subscribe",
+    "madeWith": "Built with care.",
+    "links": {
+      "imprint": "Imprint",
+      "privacy": "Privacy Policy"
+    }
+  },
+  "errors": {
+    "required": "This field is required.",
+    "invalidEmail": "Please enter a valid email address.",
+    "minLength": "Must be at least {min} characters.",
+    "maxLength": "Must be at most {max} characters.",
+    "starsRequired": "Please select a rating.",
+    "generic": "Something went wrong. Please try again.",
+    "notFound": "Page not found.",
+    "notFoundDescription": "The page you are looking for does not exist."
+  },
+  "common": {
+    "loading": "Loading...",
+    "viewAll": "View All",
+    "backTo": "Back to {page}",
+    "learnMore": "Learn More",
+    "close": "Close",
+    "open": "Open menu",
+    "language": "Language",
+    "english": "English",
+    "german": "German",
+    "greek": "Greek"
+  }
+}

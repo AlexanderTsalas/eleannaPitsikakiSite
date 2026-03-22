@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "biography": "Biographie",
+    "discography": "Diskographie",
+    "tours": "Konzerte",
+    "projects": "Projekte",
+    "teaching": "Lehre",
+    "press": "Presse",
+    "shop": "Shop",
+    "contact": "Kontakt",
+    "news": "Neuigkeiten",
+    "home": "Startseite"
+  },
+  "hero": {
+    "subtitle": "Kanun-Künstlerin",
+    "scrollCue": "Entdecken"
+  },
+  "biography": {
+    "title": "Biographie",
+    "pageTitle": "Biographie | Eleanna Pitsikaki",
+    "metaDescription": "Eleanna Pitsikaki ist eine der markantesten Stimmen des Kanun auf der globalen Musikbühne. Geboren auf Kreta, lebt sie in Deutschland.",
+    "shortBio": "Eleanna Pitsikaki ist eine der markantesten Stimmen des Kanun auf der globalen Musikbühne. Geboren auf Kreta und in Deutschland lebend, verwebt sie Maqam, Jazz und Klänge der Vorfahren zu einer zeitgenössischen transkulturellen Sprache.",
+    "fullBio": "TODO: Biographietext einfügen",
+    "facts": {
+      "instrument": "Kanun",
+      "origin": "Kreta, Griechenland",
+      "based": "Frankfurt, Deutschland",
+      "genres": "Weltmusik · Jazz · Transkulturelle Musik · Osmanische klassische Musik"
+    }
+  },
+  "discography": {
+    "title": "Diskographie",
+    "pageTitle": "Diskographie | Eleanna Pitsikaki",
+    "metaDescription": "Entdecke die Diskographie von Eleanna Pitsikaki, einschließlich des Debütalbums Àroma.",
+    "buyOn": "Auf Bandcamp kaufen",
+    "listenOn": "Anhören",
+    "reviews": "Rezensionen",
+    "writeReview": "Rezension schreiben",
+    "noAlbums": "Keine Alben gefunden."
+  },
+  "tours": {
+    "title": "Touren & Konzerte",
+    "pageTitle": "Konzerte | Eleanna Pitsikaki",
+    "metaDescription": "Bevorstehende Konzerte und Touren von Eleanna Pitsikaki.",
+    "tickets": "Tickets kaufen",
+    "noEvents": "Keine bevorstehenden Veranstaltungen. Bald mehr.",
+    "upcoming": "Bevorstehende Konzerte",
+    "past": "Vergangene Konzerte"
+  },
+  "projects": {
+    "title": "Projekte",
+    "pageTitle": "Projekte | Eleanna Pitsikaki",
+    "metaDescription": "Musikalische Projekte von Eleanna Pitsikaki, darunter Trickster Orchestra und OMOPO Orchestra.",
+    "tricksterOrchestra": {
+      "name": "Trickster Orchestra",
+      "description": "Ein einzigartiges Ensemble bei ECM Records, das transkulturelle Improvisation mit orchestraler Komposition verbindet. Eleanna ist Kernmitglied und Kanun-Stimme dieses international gefeierten Projekts."
+    },
+    "omopo": {
+      "name": "OMOPO Orchestra",
+      "description": "Als künstlerische Leiterin führt Eleanna das OMOPO — ein interkulturelles Orchester, das die klanglichen Brücken zwischen Nahem Osten, Mittelmeer und Europa erkundet."
+    }
+  },
+  "teaching": {
+    "title": "Lehre",
+    "pageTitle": "Lehre | Eleanna Pitsikaki",
+    "metaDescription": "Eleanna Pitsikaki unterrichtet Kanun und transkulturelle Musik an führenden deutschen Musikhochschulen.",
+    "intro": "Eleanna widmet sich der Weitergabe der Kunst des Kanun und der Vielfalt transkultureller Musik an die nächste Generation von Musikerinnen und Musikern.",
+    "institutions": "Lehreinrichtungen",
+    "workshops": "Workshops",
+    "workshopsDescription": "Eleanna bietet Meisterkurse und Workshops zu Kanun-Technik, Maqam-Theorie und transkultureller Improvisation an. Für Anfragen nutzen Sie bitte das Kontaktformular."
+  },
+  "press": {
+    "title": "Presse & Auszeichnungen",
+    "pageTitle": "Presse | Eleanna Pitsikaki",
+    "metaDescription": "Presseberichte und Auszeichnungen für Eleanna Pitsikaki und ihr Album Àroma.",
+    "awards": "Auszeichnungen & Anerkennung",
+    "quotes": "Pressestimmen",
+    "pressKit": "Pressekit herunterladen",
+    "silverAward": "Silberpreis",
+    "globalMusicAwards": "Global Music Awards",
+    "preis": "Nominiert: Preis der deutschen Schallplattenkritik"
+  },
+  "shop": {
+    "title": "Shop",
+    "pageTitle": "Shop | Eleanna Pitsikaki",
+    "metaDescription": "Musik und Merchandise von Eleanna Pitsikaki kaufen.",
+    "addToCart": "In den Warenkorb",
+    "buyNow": "Jetzt kaufen",
+    "checkout": "Zur Kasse",
+    "cart": "Warenkorb",
+    "emptyCart": "Ihr Warenkorb ist leer.",
+    "continueShopping": "Weiter einkaufen",
+    "orderTotal": "Gesamtbetrag",
+    "quantity": "Menge",
+    "remove": "Entfernen",
+    "digital": "Digitaler Download",
+    "merch": "Merchandise",
+    "free": "Kostenlos",
+    "successTitle": "Vielen Dank!",
+    "successMessage": "Ihre Bestellung wurde bestätigt. Überprüfen Sie Ihre E-Mail für Details.",
+    "backToShop": "Zurück zum Shop"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "pageTitle": "Kontakt | Eleanna Pitsikaki",
+    "metaDescription": "Kontaktieren Sie Eleanna Pitsikaki für Buchungen, Presse und Unterrichtsanfragen.",
+    "form": {
+      "name": "Ihr Name",
+      "email": "E-Mail-Adresse",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "submit": "Nachricht senden",
+      "sending": "Wird gesendet...",
+      "subjects": {
+        "booking": "Konzertbuchung",
+        "press": "Presseanfrage",
+        "teaching": "Unterricht / Workshop",
+        "general": "Allgemeine Anfrage"
+      }
+    },
+    "success": "Vielen Dank! Ihre Nachricht ist eingegangen. Ich melde mich bald.",
+    "error": "Etwas ist schiefgelaufen. Bitte erneut versuchen oder direkt per E-Mail kontaktieren.",
+    "socialLinks": "Social & Links",
+    "bookingAgent": "Für Buchungen nutzen Sie bitte das obige Formular oder kontaktieren Sie direkt."
+  },
+  "news": {
+    "title": "Neuigkeiten",
+    "pageTitle": "Neuigkeiten | Eleanna Pitsikaki",
+    "metaDescription": "Aktuelle Neuigkeiten von Eleanna Pitsikaki.",
+    "readMore": "Weiterlesen",
+    "backToNews": "Zurück zu den Neuigkeiten",
+    "noNews": "Noch keine Artikel vorhanden."
+  },
+  "ratings": {
+    "writeReview": "Rezension schreiben",
+    "yourName": "Ihr Name",
+    "yourEmail": "E-Mail (optional)",
+    "yourRating": "Ihre Bewertung",
+    "yourReview": "Ihre Rezension (optional)",
+    "reviewPlaceholder": "Teilen Sie Ihre Gedanken zu diesem Album...",
+    "submit": "Rezension einreichen",
+    "submitting": "Wird eingereicht...",
+    "success": "Vielen Dank! Ihre Rezension wartet auf Freischaltung.",
+    "error": "Ihre Rezension konnte nicht eingereicht werden. Bitte erneut versuchen.",
+    "noReviews": "Noch keine Rezensionen. Seien Sie der Erste!",
+    "aggregate": "{count} Bewertungen · Durchschnitt {average}/5",
+    "reviewedBy": "Rezensiert von {name}",
+    "stars": "{count} Sterne"
+  },
+  "footer": {
+    "tagline": "Kanun-Künstlerin · Preisträgerin · Transkulturelle Klangforscherin",
+    "copyright": "© {year} Eleanna Pitsikaki. Alle Rechte vorbehalten.",
+    "newsletter": "Auf dem Laufenden bleiben",
+    "newsletterDescription": "Neuigkeiten über Konzerte, Veröffentlichungen und Workshops.",
+    "newsletterPlaceholder": "Ihre E-Mail-Adresse",
+    "newsletterSubmit": "Abonnieren",
+    "madeWith": "Mit Sorgfalt gebaut.",
+    "links": {
+      "imprint": "Impressum",
+      "privacy": "Datenschutz"
+    }
+  },
+  "errors": {
+    "required": "Dieses Feld ist erforderlich.",
+    "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "minLength": "Mindestens {min} Zeichen erforderlich.",
+    "maxLength": "Maximal {max} Zeichen erlaubt.",
+    "starsRequired": "Bitte wählen Sie eine Bewertung.",
+    "generic": "Etwas ist schiefgelaufen. Bitte erneut versuchen.",
+    "notFound": "Seite nicht gefunden.",
+    "notFoundDescription": "Die gesuchte Seite existiert nicht."
+  },
+  "common": {
+    "loading": "Wird geladen...",
+    "viewAll": "Alle anzeigen",
+    "backTo": "Zurück zu {page}",
+    "learnMore": "Mehr erfahren",
+    "close": "Schließen",
+    "open": "Menü öffnen",
+    "language": "Sprache",
+    "english": "Englisch",
+    "german": "Deutsch",
+    "greek": "Griechisch"
+  }
+}
